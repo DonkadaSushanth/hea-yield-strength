@@ -1,0 +1,5 @@
+pandas          # tables of data (DataFrames)
+numpy           # fast numbers and arrays
+matplotlib      # plots
+scikit-learn    # machine learning models and cross-validation
+ipykernel       # lets VS Code run notebook cells with this venv
